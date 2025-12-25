@@ -24,7 +24,7 @@ The focus of this exercise is understanding how CSS Grid works, structuring layo
 - Applying best practices for modern layouts
 
 ## Live Preview
-gabfrancadev.github.io/wildbeast/
+https://gabfrancadev.github.io/wildbeast/
 
 ## Credits
 This project was developed as part of the Origamid front-end course for educational purposes.
